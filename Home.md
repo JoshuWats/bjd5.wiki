@@ -1,4 +1,4 @@
-Local version of Black Jumbo Dog.
+Local modify of Black Jumbo Dog.
 * 6.2.0._1_
 * * Forked from 6.2.0.
 * * ftpserver/server.cs、日本語コメントが化けていたものをprevious見て修復
