@@ -7,7 +7,7 @@ Local modify of Black Jumbo Dog.
 * * Modified not caused 550 at RETR by directory-file-name on the current path.
 ***
 * 6.2.0._?_
- * Modifying the function of tftp.
+* * Modifying the function of tftp.
 ***
 * SyslogServer
 ** test
