@@ -11,11 +11,11 @@ Local modify of Black Jumbo Dog.
 ***
 * 6.2.0._3_
 * SyslogServer
-** test
+* * test
 * 6.2.0._4_
 * Tftpserver
-** modify and bugfix.
+* * modify and bugfix.
 ***
 * 6.2.0._5_
 * SnmptrapServer
-** test
+* * test
