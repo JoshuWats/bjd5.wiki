@@ -9,9 +9,12 @@ Local modify of Black Jumbo Dog.
 * 6.2.0._?_
 * * Modifying the function of tftp.
 ***
-* 6.2.0._4_
+* 6.2.0._3_
 * SyslogServer
 ** test
+* 6.2.0._4_
+* Tftpserver
+** modify and bugfix.
 ***
 * 6.2.0._5_
 * SnmptrapServer
